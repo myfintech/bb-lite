@@ -27,7 +27,7 @@
     "@bb/tunnel-client": "workspace:*",
     "@bb/tunnel-contract": "workspace:*",
     "better-sqlite3": "12.10.0",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
