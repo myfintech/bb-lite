@@ -93,6 +93,6 @@
     "tailwindcss": "^4.3.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "unified": "^11.0.5",
-    "vite": "^8.0.12"
+    "vite": "^8.1.7"
   }
 }
